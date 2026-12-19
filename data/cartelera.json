@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-19T15:39:05.017Z",
+  "generado": "2026-12-19T19:26:25.905Z",
   "fecha": "2026-12-19",
   "dias": [
     "2026-12-19",
@@ -306,51 +306,6 @@
           "url": "https://cinepolis.com/cl?cinema=cinepolis-mall-plaza-los-dominicos-santiago-oriente"
         },
         {
-          "cine": "cineplanet-cp-alameda",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T12:00:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
-        },
-        {
-          "cine": "cineplanet-cp-independencia",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T12:00:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
-        },
-        {
-          "cine": "cineplanet-cp-costanera",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "PRIME",
-          "idioma": "SUB",
-          "inicio": "2026-12-19T12:00:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
-        },
-        {
-          "cine": "cineplanet-cp-florida",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "SUB",
-          "inicio": "2026-12-19T12:00:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
-        },
-        {
-          "cine": "cineplanet-cp-quilin",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T12:00:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
-        },
-        {
           "cine": "cinepolis-cinepolis-parque-arauco",
           "dia": "2026-12-19",
           "sala": null,
@@ -423,72 +378,6 @@
           "url": "https://cinepolis.com/cl?cinema=cinepolis-parque-arauco-santiago-oriente"
         },
         {
-          "cine": "cinemark-mallplaza-norte",
-          "dia": "2026-12-19",
-          "sala": "Sala 4",
-          "formato": "3D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T12:40:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-oeste",
-          "dia": "2026-12-19",
-          "sala": "Sala 4",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T12:40:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mid-mall-maipu",
-          "dia": "2026-12-19",
-          "sala": "Sala 5",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T12:40:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cineplanet-cp-alameda",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T12:40:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
-        },
-        {
-          "cine": "cineplanet-cp-costanera",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "SUB",
-          "inicio": "2026-12-19T12:40:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
-        },
-        {
-          "cine": "cineplanet-cp-florida",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T12:40:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
-        },
-        {
-          "cine": "cinemark-alto-las-condes",
-          "dia": "2026-12-19",
-          "sala": "Sala 1",
-          "formato": "3D",
-          "atributos": [
-            "PREMIER"
-          ],
-          "idioma": "S/I",
-          "inicio": "2026-12-19T12:50:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
           "cine": "cinepolis-cinepolis-plaza-egana",
           "dia": "2026-12-19",
           "sala": null,
@@ -496,60 +385,6 @@
           "idioma": "SUB",
           "inicio": "2026-12-19T12:50:00-03:00",
           "url": "https://cinepolis.com/cl?cinema=cinepolis-plaza-egana-santiago-oriente"
-        },
-        {
-          "cine": "cinemark-portal-nunoa",
-          "dia": "2026-12-19",
-          "sala": "Sala 4",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T13:00:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-tobalaba",
-          "dia": "2026-12-19",
-          "sala": "Sala 1",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T13:00:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-oeste",
-          "dia": "2026-12-19",
-          "sala": "Sala 13",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T13:00:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cineplanet-cp-independencia",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T13:00:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
-        },
-        {
-          "cine": "cineplanet-cp-florida",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "SUB",
-          "inicio": "2026-12-19T13:00:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
-        },
-        {
-          "cine": "cineplanet-cp-quilin",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T13:00:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
         },
         {
           "cine": "cinepolis-cinepolis-mall-plaza-los-dominicos",
@@ -568,96 +403,6 @@
           "idioma": "SUB",
           "inicio": "2026-12-19T13:00:00-03:00",
           "url": "https://cinepolis.com/cl?cinema=cinepolis-la-reina-santiago-oriente"
-        },
-        {
-          "cine": "cinemark-mallplaza-vespucio",
-          "dia": "2026-12-19",
-          "sala": "Sala 8",
-          "formato": "3D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T13:10:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-norte",
-          "dia": "2026-12-19",
-          "sala": "Sala 2",
-          "formato": "2D",
-          "atributos": [
-            "DBOX"
-          ],
-          "idioma": "S/I",
-          "inicio": "2026-12-19T13:10:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mid-mall-maipu",
-          "dia": "2026-12-19",
-          "sala": "Sala 3",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T13:10:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-gran-avenida",
-          "dia": "2026-12-19",
-          "sala": "Sala 2",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T13:10:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-alto-las-condes",
-          "dia": "2026-12-19",
-          "sala": "Sala 8",
-          "formato": "XD",
-          "atributos": [
-            "XD"
-          ],
-          "idioma": "S/I",
-          "inicio": "2026-12-19T13:20:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-oeste",
-          "dia": "2026-12-19",
-          "sala": "Sala 7",
-          "formato": "3D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T13:20:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cineplanet-cp-alameda",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T13:20:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
-        },
-        {
-          "cine": "cineplanet-cp-costanera",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "SUB",
-          "inicio": "2026-12-19T13:20:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
-        },
-        {
-          "cine": "cinemark-la-dehesa",
-          "dia": "2026-12-19",
-          "sala": "Sala Cinemark Portal La Dehesa - 5",
-          "formato": "3D",
-          "atributos": [
-            "PREMIER"
-          ],
-          "idioma": "S/I",
-          "inicio": "2026-12-19T13:30:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
         },
         {
           "cine": "cinepolis-cinepolis-parque-arauco",
@@ -687,111 +432,6 @@
           "url": "https://cinepolis.com/cl?cinema=cinepolis-paseo-los-trapenses-santiago-oriente"
         },
         {
-          "cine": "cinemark-alto-las-condes",
-          "dia": "2026-12-19",
-          "sala": "Sala 6",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T13:40:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-portal-nunoa",
-          "dia": "2026-12-19",
-          "sala": "Sala 1",
-          "formato": "3D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T13:40:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-vespucio",
-          "dia": "2026-12-19",
-          "sala": "Sala 9",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T13:40:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-tobalaba",
-          "dia": "2026-12-19",
-          "sala": "Sala 3",
-          "formato": "XD",
-          "atributos": [
-            "XD"
-          ],
-          "idioma": "S/I",
-          "inicio": "2026-12-19T13:40:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-norte",
-          "dia": "2026-12-19",
-          "sala": "Sala 6",
-          "formato": "3D",
-          "atributos": [
-            "DBOX"
-          ],
-          "idioma": "S/I",
-          "inicio": "2026-12-19T13:40:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-oeste",
-          "dia": "2026-12-19",
-          "sala": "Sala 14",
-          "formato": "3D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T13:40:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mid-mall-maipu",
-          "dia": "2026-12-19",
-          "sala": "Sala 4",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T13:40:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-gran-avenida",
-          "dia": "2026-12-19",
-          "sala": "Sala 4",
-          "formato": "3D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T13:40:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cineplanet-cp-independencia",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T13:40:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
-        },
-        {
-          "cine": "cineplanet-cp-florida",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T13:40:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
-        },
-        {
-          "cine": "cineplanet-cp-quilin",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T13:40:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
-        },
-        {
           "cine": "cinepolis-cinepolis-plaza-egana",
           "dia": "2026-12-19",
           "sala": null,
@@ -799,69 +439,6 @@
           "idioma": "DOB",
           "inicio": "2026-12-19T13:40:00-03:00",
           "url": "https://cinepolis.com/cl?cinema=cinepolis-plaza-egana-santiago-oriente"
-        },
-        {
-          "cine": "cinemark-alto-las-condes",
-          "dia": "2026-12-19",
-          "sala": "Sala 2",
-          "formato": "3D",
-          "atributos": [
-            "PREMIER"
-          ],
-          "idioma": "S/I",
-          "inicio": "2026-12-19T13:50:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-vespucio",
-          "dia": "2026-12-19",
-          "sala": "Sala 5",
-          "formato": "3D",
-          "atributos": [
-            "PREMIER"
-          ],
-          "idioma": "S/I",
-          "inicio": "2026-12-19T13:50:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-vespucio",
-          "dia": "2026-12-19",
-          "sala": "Sala 1",
-          "formato": "2D",
-          "atributos": [
-            "PREMIER"
-          ],
-          "idioma": "S/I",
-          "inicio": "2026-12-19T13:50:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-oeste",
-          "dia": "2026-12-19",
-          "sala": "Sala 6",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T14:00:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cineplanet-cp-alameda",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "3D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T14:00:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
-        },
-        {
-          "cine": "cineplanet-cp-florida",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "SUB",
-          "inicio": "2026-12-19T14:00:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
         },
         {
           "cine": "cinepolis-cinepolis-mall-plaza-los-dominicos",
@@ -891,85 +468,6 @@
           "url": "https://cinepolis.com/cl?cinema=cinepolis-paseo-los-trapenses-santiago-oriente"
         },
         {
-          "cine": "cinemark-portal-nunoa",
-          "dia": "2026-12-19",
-          "sala": "Sala 3",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T14:10:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-tobalaba",
-          "dia": "2026-12-19",
-          "sala": "Sala 5",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T14:10:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-norte",
-          "dia": "2026-12-19",
-          "sala": "Sala 8",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T14:10:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mid-mall-maipu",
-          "dia": "2026-12-19",
-          "sala": "Sala 6",
-          "formato": "3D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T14:10:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-alto-las-condes",
-          "dia": "2026-12-19",
-          "sala": "Sala 7",
-          "formato": "3D",
-          "atributos": [
-            "DBOX"
-          ],
-          "idioma": "S/I",
-          "inicio": "2026-12-19T14:20:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-oeste",
-          "dia": "2026-12-19",
-          "sala": "Sala 10",
-          "formato": "XD",
-          "atributos": [
-            "XD",
-            "DBOX"
-          ],
-          "idioma": "S/I",
-          "inicio": "2026-12-19T14:20:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cineplanet-cp-independencia",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "3D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T14:20:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
-        },
-        {
-          "cine": "cineplanet-cp-quilin",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "SUB",
-          "inicio": "2026-12-19T14:20:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
-        },
-        {
           "cine": "cinepolis-cinepolis-la-reina",
           "dia": "2026-12-19",
           "sala": null,
@@ -977,27 +475,6 @@
           "idioma": "DOB",
           "inicio": "2026-12-19T14:20:00-03:00",
           "url": "https://cinepolis.com/cl?cinema=cinepolis-la-reina-santiago-oriente"
-        },
-        {
-          "cine": "cinemark-la-dehesa",
-          "dia": "2026-12-19",
-          "sala": "Sala Cinemark Portal La Dehesa - 1",
-          "formato": "2D",
-          "atributos": [
-            "PREMIER"
-          ],
-          "idioma": "S/I",
-          "inicio": "2026-12-19T14:30:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-gran-avenida",
-          "dia": "2026-12-19",
-          "sala": "Sala 3",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T14:30:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
         },
         {
           "cine": "cinepolis-cinepolis-la-reina",
@@ -1007,75 +484,6 @@
           "idioma": "SUB",
           "inicio": "2026-12-19T14:35:00-03:00",
           "url": "https://cinepolis.com/cl?cinema=cinepolis-la-reina-santiago-oriente"
-        },
-        {
-          "cine": "cinemark-alto-las-condes",
-          "dia": "2026-12-19",
-          "sala": "Sala 12",
-          "formato": "2D",
-          "atributos": [
-            "PREMIER"
-          ],
-          "idioma": "S/I",
-          "inicio": "2026-12-19T14:40:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-vespucio",
-          "dia": "2026-12-19",
-          "sala": "Sala 10",
-          "formato": "3D",
-          "atributos": [
-            "DBOX"
-          ],
-          "idioma": "S/I",
-          "inicio": "2026-12-19T14:40:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-norte",
-          "dia": "2026-12-19",
-          "sala": "Sala 3",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T14:40:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-oeste",
-          "dia": "2026-12-19",
-          "sala": "Sala 5",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T14:40:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cineplanet-cp-alameda",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "SUB",
-          "inicio": "2026-12-19T14:40:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
-        },
-        {
-          "cine": "cineplanet-cp-independencia",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "SUB",
-          "inicio": "2026-12-19T14:40:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
-        },
-        {
-          "cine": "cineplanet-cp-costanera",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T14:40:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
         },
         {
           "cine": "cinepolis-cinepolis-casa-costanera",
@@ -1123,72 +531,6 @@
           "url": "https://cinepolis.com/cl?cinema=cinepolis-paseo-los-trapenses-santiago-oriente"
         },
         {
-          "cine": "cinemark-alto-las-condes",
-          "dia": "2026-12-19",
-          "sala": "Sala 5",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T14:50:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-portal-nunoa",
-          "dia": "2026-12-19",
-          "sala": "Sala 7",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T14:50:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-vespucio",
-          "dia": "2026-12-19",
-          "sala": "Sala 2",
-          "formato": "3D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T14:50:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mid-mall-maipu",
-          "dia": "2026-12-19",
-          "sala": "Sala 7",
-          "formato": "XD",
-          "atributos": [
-            "XD"
-          ],
-          "idioma": "S/I",
-          "inicio": "2026-12-19T14:50:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-oeste",
-          "dia": "2026-12-19",
-          "sala": "Sala 8",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T15:00:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cineplanet-cp-florida",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T15:00:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
-        },
-        {
-          "cine": "cineplanet-cp-quilin",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T15:00:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
-        },
-        {
           "cine": "cinepolis-cinepolis-la-reina",
           "dia": "2026-12-19",
           "sala": null,
@@ -1196,30 +538,6 @@
           "idioma": "SUB",
           "inicio": "2026-12-19T15:00:00-03:00",
           "url": "https://cinepolis.com/cl?cinema=cinepolis-la-reina-santiago-oriente"
-        },
-        {
-          "cine": "cinemark-la-dehesa",
-          "dia": "2026-12-19",
-          "sala": "Sala Cinemark Portal La Dehesa - 4",
-          "formato": "3D",
-          "atributos": [
-            "PREMIER"
-          ],
-          "idioma": "S/I",
-          "inicio": "2026-12-19T15:10:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-norte",
-          "dia": "2026-12-19",
-          "sala": "Sala 7",
-          "formato": "XD",
-          "atributos": [
-            "XD"
-          ],
-          "idioma": "S/I",
-          "inicio": "2026-12-19T15:10:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
         },
         {
           "cine": "cinepolis-cinepolis-parque-arauco",
@@ -1231,34 +549,7 @@
           "url": "https://cinepolis.com/cl?cinema=cinepolis-parque-arauco-santiago-oriente"
         },
         {
-          "cine": "cinemark-mallplaza-vespucio",
-          "dia": "2026-12-19",
-          "sala": "Sala 7",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T15:20:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-oeste",
-          "dia": "2026-12-19",
-          "sala": "Sala 11",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T15:20:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
           "cine": "cineplanet-cp-alameda",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T15:20:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
-        },
-        {
-          "cine": "cineplanet-cp-independencia",
           "dia": "2026-12-19",
           "sala": null,
           "formato": "2D",
@@ -1272,15 +563,6 @@
           "sala": null,
           "formato": "2D",
           "idioma": "DOB",
-          "inicio": "2026-12-19T15:20:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
-        },
-        {
-          "cine": "cineplanet-cp-florida",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "SUB",
           "inicio": "2026-12-19T15:20:00-03:00",
           "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
         },
@@ -1321,36 +603,6 @@
           "url": "https://cinepolis.com/cl?cinema=cinepolis-la-reina-santiago-oriente"
         },
         {
-          "cine": "cinemark-alto-las-condes",
-          "dia": "2026-12-19",
-          "sala": "Sala 10",
-          "formato": "3D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T15:40:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-vespucio",
-          "dia": "2026-12-19",
-          "sala": "Sala 6",
-          "formato": "3D",
-          "atributos": [
-            "DBOX"
-          ],
-          "idioma": "S/I",
-          "inicio": "2026-12-19T15:40:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-tobalaba",
-          "dia": "2026-12-19",
-          "sala": "Sala 2",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T15:40:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
           "cine": "cinepolis-cinepolis-parque-arauco",
           "dia": "2026-12-19",
           "sala": null,
@@ -1360,36 +612,6 @@
           "url": "https://cinepolis.com/cl?cinema=cinepolis-parque-arauco-santiago-oriente"
         },
         {
-          "cine": "cinemark-la-dehesa",
-          "dia": "2026-12-19",
-          "sala": "Sala Cinemark Portal La Dehesa - 2",
-          "formato": "2D",
-          "atributos": [
-            "PREMIER"
-          ],
-          "idioma": "S/I",
-          "inicio": "2026-12-19T15:50:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mid-mall-maipu",
-          "dia": "2026-12-19",
-          "sala": "Sala 1",
-          "formato": "3D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T15:50:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-gran-avenida",
-          "dia": "2026-12-19",
-          "sala": "Sala 1",
-          "formato": "3D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T15:50:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
           "cine": "cinepolis-cinepolis-la-reina",
           "dia": "2026-12-19",
           "sala": null,
@@ -1397,15 +619,6 @@
           "idioma": "DOB",
           "inicio": "2026-12-19T15:50:00-03:00",
           "url": "https://cinepolis.com/cl?cinema=cinepolis-la-reina-santiago-oriente"
-        },
-        {
-          "cine": "cinemark-mallplaza-oeste",
-          "dia": "2026-12-19",
-          "sala": "Sala 12",
-          "formato": "3D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T16:00:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
         },
         {
           "cine": "cineplanet-cp-alameda",
@@ -1471,24 +684,6 @@
           "url": "https://cinepolis.com/cl?cinema=cinepolis-paseo-los-trapenses-santiago-oriente"
         },
         {
-          "cine": "cinemark-alto-las-condes",
-          "dia": "2026-12-19",
-          "sala": "Sala 4",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T16:10:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-portal-nunoa",
-          "dia": "2026-12-19",
-          "sala": "Sala 2",
-          "formato": "3D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T16:10:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
           "cine": "cinepolis-cinepolis-parque-arauco",
           "dia": "2026-12-19",
           "sala": null,
@@ -1496,42 +691,6 @@
           "idioma": "SUB",
           "inicio": "2026-12-19T16:15:00-03:00",
           "url": "https://cinepolis.com/cl?cinema=cinepolis-parque-arauco-santiago-oriente"
-        },
-        {
-          "cine": "cinemark-mallplaza-tobalaba",
-          "dia": "2026-12-19",
-          "sala": "Sala 6",
-          "formato": "3D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T16:20:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-norte",
-          "dia": "2026-12-19",
-          "sala": "Sala 4",
-          "formato": "3D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T16:20:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-oeste",
-          "dia": "2026-12-19",
-          "sala": "Sala 4",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T16:20:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mid-mall-maipu",
-          "dia": "2026-12-19",
-          "sala": "Sala 5",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T16:20:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
         },
         {
           "cine": "cineplanet-cp-independencia",
@@ -8531,15 +7690,6 @@
           "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
         },
         {
-          "cine": "cineplanet-cp-costanera",
-          "dia": "2026-12-21",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "SUB",
-          "inicio": "2026-12-21T13:20:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
-        },
-        {
           "cine": "cinemark-la-dehesa",
           "dia": "2026-12-21",
           "sala": "Sala Cinemark Portal La Dehesa - 5",
@@ -9350,15 +8500,6 @@
           "sala": null,
           "formato": "2D",
           "idioma": "DOB",
-          "inicio": "2026-12-21T16:00:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
-        },
-        {
-          "cine": "cineplanet-cp-costanera",
-          "dia": "2026-12-21",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "SUB",
           "inicio": "2026-12-21T16:00:00-03:00",
           "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
         },
@@ -15189,6 +14330,15 @@
           "url": "https://www.cinemark.cl/pelicula/avengers-doomsday/compra-entradas/entradas"
         },
         {
+          "cine": "cineplanet-cp-costanera",
+          "dia": "2026-12-22",
+          "sala": null,
+          "formato": "2D",
+          "idioma": "DOB",
+          "inicio": "2026-12-22T22:00:00-03:00",
+          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday"
+        },
+        {
           "cine": "cineplanet-cp-florida",
           "dia": "2026-12-22",
           "sala": null,
@@ -15581,15 +14731,6 @@
           "url": "https://cinepolis.com/cl?cinema=cinepolis-la-reina-santiago-oriente"
         },
         {
-          "cine": "cineplanet-cp-costanera",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T12:10:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/duna-parte-tres"
-        },
-        {
           "cine": "cinepolis-cinepolis-plaza-egana",
           "dia": "2026-12-19",
           "sala": null,
@@ -15608,15 +14749,6 @@
           "url": "https://cinepolis.com/cl?cinema=cinepolis-parque-arauco-santiago-oriente"
         },
         {
-          "cine": "cineplanet-cp-florida",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T12:30:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/duna-parte-tres"
-        },
-        {
           "cine": "cinepolis-cinepolis-la-reina",
           "dia": "2026-12-19",
           "sala": null,
@@ -15624,51 +14756,6 @@
           "idioma": "SUB",
           "inicio": "2026-12-19T12:45:00-03:00",
           "url": "https://cinepolis.com/cl?cinema=cinepolis-la-reina-santiago-oriente"
-        },
-        {
-          "cine": "cineplanet-cp-costanera",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T13:10:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/duna-parte-tres"
-        },
-        {
-          "cine": "cineplanet-cp-independencia",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T14:00:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/duna-parte-tres"
-        },
-        {
-          "cine": "cineplanet-cp-florida",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "SUB",
-          "inicio": "2026-12-19T14:10:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/duna-parte-tres"
-        },
-        {
-          "cine": "cineplanet-cp-alameda",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T14:20:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/duna-parte-tres"
-        },
-        {
-          "cine": "cineplanet-cp-costanera",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "PRIME",
-          "idioma": "SUB",
-          "inicio": "2026-12-19T14:20:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/duna-parte-tres"
         },
         {
           "cine": "cinepolis-cinepolis-parque-arauco",
@@ -15707,15 +14794,6 @@
           "url": "https://www.cineplanet.cl/pelicula/duna-parte-tres"
         },
         {
-          "cine": "cineplanet-cp-independencia",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T15:00:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/duna-parte-tres"
-        },
-        {
           "cine": "normandie",
           "dia": "2026-12-19",
           "sala": null,
@@ -15723,15 +14801,6 @@
           "idioma": "SUB",
           "inicio": "2026-12-19T15:00:00-03:00",
           "url": "https://www.flow.cl/btn.php?token=oxocouu"
-        },
-        {
-          "cine": "cineplanet-cp-quilin",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T15:20:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/duna-parte-tres"
         },
         {
           "cine": "cinepolis-cinepolis-la-reina",
@@ -17336,6 +16405,15 @@
           "url": "https://www.cineplanet.cl/pelicula/duna-parte-tres"
         },
         {
+          "cine": "cineplanet-cp-costanera",
+          "dia": "2026-12-22",
+          "sala": null,
+          "formato": "2D",
+          "idioma": "SUB",
+          "inicio": "2026-12-22T19:20:00-03:00",
+          "url": "https://www.cineplanet.cl/pelicula/duna-parte-tres"
+        },
+        {
           "cine": "cinepolis-cinepolis-la-reina",
           "dia": "2026-12-22",
           "sala": null,
@@ -17444,6 +16522,15 @@
           "url": "https://cinepolis.com/cl?cinema=cinepolis-plaza-egana-santiago-oriente"
         },
         {
+          "cine": "cineplanet-cp-costanera",
+          "dia": "2026-12-22",
+          "sala": null,
+          "formato": "2D",
+          "idioma": "SUB",
+          "inicio": "2026-12-22T22:30:00-03:00",
+          "url": "https://www.cineplanet.cl/pelicula/duna-parte-tres"
+        },
+        {
           "cine": "cineplanet-cp-florida",
           "dia": "2026-12-22",
           "sala": null,
@@ -17472,120 +16559,6 @@
       "poster": "https://cdn.cinemark.cl/content/posters/HO00015499.jpg",
       "sinopsis": null,
       "funciones": [
-        {
-          "cine": "cinemark-la-dehesa",
-          "dia": "2026-12-19",
-          "sala": "Sala Cinemark Portal La Dehesa - 3",
-          "formato": "2D",
-          "atributos": [
-            "PREMIER"
-          ],
-          "idioma": "S/I",
-          "inicio": "2026-12-19T12:50:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/duna-parte-3/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-alto-las-condes",
-          "dia": "2026-12-19",
-          "sala": "Sala 3",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T13:10:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/duna-parte-3/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-vespucio",
-          "dia": "2026-12-19",
-          "sala": "Sala 3",
-          "formato": "2D",
-          "atributos": [
-            "PREMIER"
-          ],
-          "idioma": "S/I",
-          "inicio": "2026-12-19T13:10:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/duna-parte-3/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-oeste",
-          "dia": "2026-12-19",
-          "sala": "Sala 1",
-          "formato": "2D",
-          "atributos": [
-            "DBOX"
-          ],
-          "idioma": "S/I",
-          "inicio": "2026-12-19T13:30:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/duna-parte-3/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-oeste",
-          "dia": "2026-12-19",
-          "sala": "Sala 9",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T13:50:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/duna-parte-3/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-alto-las-condes",
-          "dia": "2026-12-19",
-          "sala": "Sala 9",
-          "formato": "2D",
-          "atributos": [
-            "DBOX"
-          ],
-          "idioma": "S/I",
-          "inicio": "2026-12-19T14:00:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/duna-parte-3/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-norte",
-          "dia": "2026-12-19",
-          "sala": "Sala 5",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T14:15:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/duna-parte-3/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-vespucio",
-          "dia": "2026-12-19",
-          "sala": "Sala 11",
-          "formato": "IMAX",
-          "atributos": [
-            "IMAX"
-          ],
-          "idioma": "S/I",
-          "inicio": "2026-12-19T14:20:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/duna-parte-3/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-portal-nunoa",
-          "dia": "2026-12-19",
-          "sala": "Sala 5",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T14:30:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/duna-parte-3/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-tobalaba",
-          "dia": "2026-12-19",
-          "sala": "Sala 4",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T14:40:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/duna-parte-3/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mid-mall-maipu",
-          "dia": "2026-12-19",
-          "sala": "Sala 2",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T14:40:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/duna-parte-3/compra-entradas/entradas"
-        },
         {
           "cine": "cinemark-la-dehesa",
           "dia": "2026-12-19",
@@ -19048,96 +18021,6 @@
           "dia": "2026-12-19",
           "sala": null,
           "formato": "XTREME",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T11:40:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday-infinity-vision"
-        },
-        {
-          "cine": "cineplanet-cp-independencia",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T12:20:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday-infinity-vision"
-        },
-        {
-          "cine": "cineplanet-cp-costanera",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "3D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T12:20:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday-infinity-vision"
-        },
-        {
-          "cine": "cineplanet-cp-florida",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T12:20:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday-infinity-vision"
-        },
-        {
-          "cine": "cineplanet-cp-quilin",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "3D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T12:20:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday-infinity-vision"
-        },
-        {
-          "cine": "cineplanet-cp-costanera",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "PRIME",
-          "idioma": "SUB",
-          "inicio": "2026-12-19T13:00:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday-infinity-vision"
-        },
-        {
-          "cine": "cineplanet-cp-florida",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "3D",
-          "idioma": "SUB",
-          "inicio": "2026-12-19T13:20:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday-infinity-vision"
-        },
-        {
-          "cine": "cineplanet-cp-costanera",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T14:00:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday-infinity-vision"
-        },
-        {
-          "cine": "cineplanet-cp-florida",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "3D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T14:20:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday-infinity-vision"
-        },
-        {
-          "cine": "cineplanet-cp-florida",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "SUB",
-          "inicio": "2026-12-19T14:40:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday-infinity-vision"
-        },
-        {
-          "cine": "cineplanet-cp-costanera",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "XTREME",
           "idioma": "SUB",
           "inicio": "2026-12-19T15:00:00-03:00",
           "url": "https://www.cineplanet.cl/pelicula/avengers-doomsday-infinity-vision"
@@ -20288,24 +19171,6 @@
           "url": "https://cinepolis.com/cl?cinema=cinepolis-plaza-egana-santiago-oriente"
         },
         {
-          "cine": "cinemark-alto-las-condes",
-          "dia": "2026-12-19",
-          "sala": "Sala 11",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T15:30:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-portal-nunoa",
-          "dia": "2026-12-19",
-          "sala": "Sala 6",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T15:50:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha/compra-entradas/entradas"
-        },
-        {
           "cine": "cinepolis-cinepolis-casa-costanera",
           "dia": "2026-12-19",
           "sala": null,
@@ -20313,27 +19178,6 @@
           "idioma": "SUB",
           "inicio": "2026-12-19T15:50:00-03:00",
           "url": "https://cinepolis.com/cl?cinema=cinepolis-casa-costanera-santiago-oriente"
-        },
-        {
-          "cine": "cinemark-mallplaza-vespucio",
-          "dia": "2026-12-19",
-          "sala": "Sala 4",
-          "formato": "2D",
-          "atributos": [
-            "PREMIER"
-          ],
-          "idioma": "S/I",
-          "inicio": "2026-12-19T16:00:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-oeste",
-          "dia": "2026-12-19",
-          "sala": "Sala 3",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T16:10:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha/compra-entradas/entradas"
         },
         {
           "cine": "cinepolis-cinepolis-mall-plaza-los-dominicos",
@@ -20630,6 +19474,15 @@
           "url": "https://www.cinemark.cl/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha/compra-entradas/entradas"
         },
         {
+          "cine": "cineplanet-cp-costanera",
+          "dia": "2026-12-21",
+          "sala": null,
+          "formato": "2D",
+          "idioma": "SUB",
+          "inicio": "2026-12-21T16:00:00-03:00",
+          "url": "https://www.cineplanet.cl/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha"
+        },
+        {
           "cine": "cinemark-mallplaza-oeste",
           "dia": "2026-12-21",
           "sala": "Sala 3",
@@ -20727,6 +19580,15 @@
           "idioma": "SUB",
           "inicio": "2026-12-22T12:00:00-03:00",
           "url": "https://cinepolis.com/cl?cinema=cinepolis-casa-costanera-santiago-oriente"
+        },
+        {
+          "cine": "cineplanet-cp-costanera",
+          "dia": "2026-12-22",
+          "sala": null,
+          "formato": "2D",
+          "idioma": "SUB",
+          "inicio": "2026-12-22T12:30:00-03:00",
+          "url": "https://www.cineplanet.cl/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha"
         },
         {
           "cine": "cinepolis-cinepolis-mall-plaza-los-dominicos",
@@ -20849,6 +19711,15 @@
           "url": "https://www.cineplanet.cl/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha"
         },
         {
+          "cine": "cineplanet-cp-costanera",
+          "dia": "2026-12-22",
+          "sala": null,
+          "formato": "2D",
+          "idioma": "SUB",
+          "inicio": "2026-12-22T22:15:00-03:00",
+          "url": "https://www.cineplanet.cl/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha"
+        },
+        {
           "cine": "cinemark-mallplaza-oeste",
           "dia": "2026-12-22",
           "sala": "Sala 3",
@@ -20868,81 +19739,6 @@
       "poster": "https://cdn.cinemark.cl/content/posters/HO00015206.jpg",
       "sinopsis": null,
       "funciones": [
-        {
-          "cine": "cineplanet-cp-alameda",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T12:20:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/hechizo-bienvenidos-a-hexe"
-        },
-        {
-          "cine": "cineplanet-cp-costanera",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T12:20:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/hechizo-bienvenidos-a-hexe"
-        },
-        {
-          "cine": "cinemark-alto-las-condes",
-          "dia": "2026-12-19",
-          "sala": "Sala 11",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T12:40:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/hechizo-bienvenidos-a-hexe/compra-entradas/entradas"
-        },
-        {
-          "cine": "cineplanet-cp-independencia",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T12:40:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/hechizo-bienvenidos-a-hexe"
-        },
-        {
-          "cine": "cineplanet-cp-quilin",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T12:40:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/hechizo-bienvenidos-a-hexe"
-        },
-        {
-          "cine": "cinemark-mallplaza-vespucio",
-          "dia": "2026-12-19",
-          "sala": "Sala 4",
-          "formato": "2D",
-          "atributos": [
-            "PREMIER"
-          ],
-          "idioma": "S/I",
-          "inicio": "2026-12-19T13:30:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/hechizo-bienvenidos-a-hexe/compra-entradas/entradas"
-        },
-        {
-          "cine": "cineplanet-cp-florida",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T13:50:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/hechizo-bienvenidos-a-hexe"
-        },
-        {
-          "cine": "cinemark-mallplaza-oeste",
-          "dia": "2026-12-19",
-          "sala": "Sala 2",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T15:50:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/hechizo-bienvenidos-a-hexe/compra-entradas/entradas"
-        },
         {
           "cine": "cineplanet-cp-florida",
           "dia": "2026-12-19",
@@ -21132,7 +19928,7 @@
           "sala": null,
           "formato": "2D",
           "idioma": "DOB",
-          "inicio": "2026-12-21T12:20:00-03:00",
+          "inicio": "2026-12-21T12:00:00-03:00",
           "url": "https://www.cineplanet.cl/pelicula/hechizo-bienvenidos-a-hexe"
         },
         {
@@ -21190,6 +19986,15 @@
           "formato": "2D",
           "idioma": "DOB",
           "inicio": "2026-12-21T13:50:00-03:00",
+          "url": "https://www.cineplanet.cl/pelicula/hechizo-bienvenidos-a-hexe"
+        },
+        {
+          "cine": "cineplanet-cp-costanera",
+          "dia": "2026-12-21",
+          "sala": null,
+          "formato": "2D",
+          "idioma": "DOB",
+          "inicio": "2026-12-21T14:20:00-03:00",
           "url": "https://www.cineplanet.cl/pelicula/hechizo-bienvenidos-a-hexe"
         },
         {
@@ -21292,6 +20097,15 @@
           "url": "https://www.cineplanet.cl/pelicula/hechizo-bienvenidos-a-hexe"
         },
         {
+          "cine": "cineplanet-cp-costanera",
+          "dia": "2026-12-22",
+          "sala": null,
+          "formato": "2D",
+          "idioma": "DOB",
+          "inicio": "2026-12-22T13:10:00-03:00",
+          "url": "https://www.cineplanet.cl/pelicula/hechizo-bienvenidos-a-hexe"
+        },
+        {
           "cine": "cinemark-mallplaza-vespucio",
           "dia": "2026-12-22",
           "sala": "Sala 4",
@@ -21310,6 +20124,15 @@
           "formato": "2D",
           "idioma": "DOB",
           "inicio": "2026-12-22T13:50:00-03:00",
+          "url": "https://www.cineplanet.cl/pelicula/hechizo-bienvenidos-a-hexe"
+        },
+        {
+          "cine": "cineplanet-cp-costanera",
+          "dia": "2026-12-22",
+          "sala": null,
+          "formato": "2D",
+          "idioma": "DOB",
+          "inicio": "2026-12-22T15:30:00-03:00",
           "url": "https://www.cineplanet.cl/pelicula/hechizo-bienvenidos-a-hexe"
         },
         {
@@ -21727,233 +20550,6 @@
           "idioma": "DOB",
           "inicio": "2026-12-22T21:30:00-03:00",
           "url": "https://cinepolis.com/cl?cinema=cinepolis-la-reina-santiago-oriente"
-        }
-      ]
-    },
-    {
-      "id": "el-gato-con-sombrero",
-      "titulo": "El Gato con Sombrero",
-      "duracion": 114,
-      "clasificacion": "TE",
-      "genero": null,
-      "poster": "https://cdn.cinemark.cl/content/posters/HO00015056.jpg",
-      "sinopsis": "Nuestro héroe asume su misión más difícil hasta ahora para el I.I.I.I. (Instituto para la Institución de Imaginación e Inspiración, LLC): para animar a Gabby y Sebastian, un par de hermanos que luchan con su mudanza a una nueva ciudad. Conocido por llevar las cosas demasiado lejos, esta podría ser la última oportunidad de este agente del caos para probarse a sí mismo... ¡o perder su sombrero mágico!",
-      "funciones": [
-        {
-          "cine": "cinepolis-cinepolis-la-reina",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T11:45:00-03:00",
-          "url": "https://cinepolis.com/cl?cinema=cinepolis-la-reina-santiago-oriente"
-        },
-        {
-          "cine": "cinemark-mallplaza-oeste",
-          "dia": "2026-12-19",
-          "sala": "Sala 2",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T13:10:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/el-gato-con-sombrero/compra-entradas/entradas"
-        },
-        {
-          "cine": "cineplanet-cp-florida",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T13:10:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/el-gato-con-sombrero"
-        },
-        {
-          "cine": "cinemark-mallplaza-norte",
-          "dia": "2026-12-19",
-          "sala": "Sala 1",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T14:00:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/el-gato-con-sombrero/compra-entradas/entradas"
-        },
-        {
-          "cine": "cineplanet-cp-florida",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-19T15:45:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/el-gato-con-sombrero"
-        },
-        {
-          "cine": "cinemark-mallplaza-oeste",
-          "dia": "2026-12-19",
-          "sala": "Sala 2",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T18:50:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/el-gato-con-sombrero/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinepolis-cinepolis-la-reina",
-          "dia": "2026-12-20",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-20T11:45:00-03:00",
-          "url": "https://cinepolis.com/cl?cinema=cinepolis-la-reina-santiago-oriente"
-        },
-        {
-          "cine": "cinemark-mallplaza-oeste",
-          "dia": "2026-12-20",
-          "sala": "Sala 2",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-20T13:10:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/el-gato-con-sombrero/compra-entradas/entradas"
-        },
-        {
-          "cine": "cineplanet-cp-florida",
-          "dia": "2026-12-20",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-20T13:10:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/el-gato-con-sombrero"
-        },
-        {
-          "cine": "cinemark-mallplaza-norte",
-          "dia": "2026-12-20",
-          "sala": "Sala 1",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-20T14:00:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/el-gato-con-sombrero/compra-entradas/entradas"
-        },
-        {
-          "cine": "cineplanet-cp-florida",
-          "dia": "2026-12-20",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-20T15:45:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/el-gato-con-sombrero"
-        },
-        {
-          "cine": "cinemark-mallplaza-oeste",
-          "dia": "2026-12-20",
-          "sala": "Sala 2",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-20T18:50:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/el-gato-con-sombrero/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinepolis-cinepolis-la-reina",
-          "dia": "2026-12-21",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-21T11:45:00-03:00",
-          "url": "https://cinepolis.com/cl?cinema=cinepolis-la-reina-santiago-oriente"
-        },
-        {
-          "cine": "cinemark-mallplaza-oeste",
-          "dia": "2026-12-21",
-          "sala": "Sala 2",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-21T13:10:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/el-gato-con-sombrero/compra-entradas/entradas"
-        },
-        {
-          "cine": "cineplanet-cp-florida",
-          "dia": "2026-12-21",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-21T13:10:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/el-gato-con-sombrero"
-        },
-        {
-          "cine": "cinemark-mallplaza-norte",
-          "dia": "2026-12-21",
-          "sala": "Sala 1",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-21T14:00:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/el-gato-con-sombrero/compra-entradas/entradas"
-        },
-        {
-          "cine": "cineplanet-cp-florida",
-          "dia": "2026-12-21",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-21T15:45:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/el-gato-con-sombrero"
-        },
-        {
-          "cine": "cinemark-mallplaza-oeste",
-          "dia": "2026-12-21",
-          "sala": "Sala 2",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-21T18:50:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/el-gato-con-sombrero/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinepolis-cinepolis-la-reina",
-          "dia": "2026-12-22",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-22T11:45:00-03:00",
-          "url": "https://cinepolis.com/cl?cinema=cinepolis-la-reina-santiago-oriente"
-        },
-        {
-          "cine": "cinemark-mallplaza-oeste",
-          "dia": "2026-12-22",
-          "sala": "Sala 2",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-22T13:10:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/el-gato-con-sombrero/compra-entradas/entradas"
-        },
-        {
-          "cine": "cineplanet-cp-florida",
-          "dia": "2026-12-22",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-22T13:10:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/el-gato-con-sombrero"
-        },
-        {
-          "cine": "cinemark-mallplaza-norte",
-          "dia": "2026-12-22",
-          "sala": "Sala 1",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-22T14:00:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/el-gato-con-sombrero/compra-entradas/entradas"
-        },
-        {
-          "cine": "cineplanet-cp-florida",
-          "dia": "2026-12-22",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "DOB",
-          "inicio": "2026-12-22T15:45:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/el-gato-con-sombrero"
-        },
-        {
-          "cine": "cinemark-mallplaza-oeste",
-          "dia": "2026-12-22",
-          "sala": "Sala 2",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-22T18:50:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/el-gato-con-sombrero/compra-entradas/entradas"
         }
       ]
     },
@@ -22376,6 +20972,206 @@
       ]
     },
     {
+      "id": "el-gato-con-sombrero",
+      "titulo": "El Gato con Sombrero",
+      "duracion": 114,
+      "clasificacion": "TE",
+      "genero": null,
+      "poster": "https://cdn.cinemark.cl/content/posters/HO00015056.jpg",
+      "sinopsis": "Nuestro héroe asume su misión más difícil hasta ahora para el I.I.I.I. (Instituto para la Institución de Imaginación e Inspiración, LLC): para animar a Gabby y Sebastian, un par de hermanos que luchan con su mudanza a una nueva ciudad. Conocido por llevar las cosas demasiado lejos, esta podría ser la última oportunidad de este agente del caos para probarse a sí mismo... ¡o perder su sombrero mágico!",
+      "funciones": [
+        {
+          "cine": "cinepolis-cinepolis-la-reina",
+          "dia": "2026-12-19",
+          "sala": null,
+          "formato": "2D",
+          "idioma": "DOB",
+          "inicio": "2026-12-19T11:45:00-03:00",
+          "url": "https://cinepolis.com/cl?cinema=cinepolis-la-reina-santiago-oriente"
+        },
+        {
+          "cine": "cineplanet-cp-florida",
+          "dia": "2026-12-19",
+          "sala": null,
+          "formato": "2D",
+          "idioma": "DOB",
+          "inicio": "2026-12-19T15:45:00-03:00",
+          "url": "https://www.cineplanet.cl/pelicula/el-gato-con-sombrero"
+        },
+        {
+          "cine": "cinemark-mallplaza-oeste",
+          "dia": "2026-12-19",
+          "sala": "Sala 2",
+          "formato": "2D",
+          "idioma": "S/I",
+          "inicio": "2026-12-19T18:50:00-03:00",
+          "url": "https://www.cinemark.cl/pelicula/el-gato-con-sombrero/compra-entradas/entradas"
+        },
+        {
+          "cine": "cinepolis-cinepolis-la-reina",
+          "dia": "2026-12-20",
+          "sala": null,
+          "formato": "2D",
+          "idioma": "DOB",
+          "inicio": "2026-12-20T11:45:00-03:00",
+          "url": "https://cinepolis.com/cl?cinema=cinepolis-la-reina-santiago-oriente"
+        },
+        {
+          "cine": "cinemark-mallplaza-oeste",
+          "dia": "2026-12-20",
+          "sala": "Sala 2",
+          "formato": "2D",
+          "idioma": "S/I",
+          "inicio": "2026-12-20T13:10:00-03:00",
+          "url": "https://www.cinemark.cl/pelicula/el-gato-con-sombrero/compra-entradas/entradas"
+        },
+        {
+          "cine": "cineplanet-cp-florida",
+          "dia": "2026-12-20",
+          "sala": null,
+          "formato": "2D",
+          "idioma": "DOB",
+          "inicio": "2026-12-20T13:10:00-03:00",
+          "url": "https://www.cineplanet.cl/pelicula/el-gato-con-sombrero"
+        },
+        {
+          "cine": "cinemark-mallplaza-norte",
+          "dia": "2026-12-20",
+          "sala": "Sala 1",
+          "formato": "2D",
+          "idioma": "S/I",
+          "inicio": "2026-12-20T14:00:00-03:00",
+          "url": "https://www.cinemark.cl/pelicula/el-gato-con-sombrero/compra-entradas/entradas"
+        },
+        {
+          "cine": "cineplanet-cp-florida",
+          "dia": "2026-12-20",
+          "sala": null,
+          "formato": "2D",
+          "idioma": "DOB",
+          "inicio": "2026-12-20T15:45:00-03:00",
+          "url": "https://www.cineplanet.cl/pelicula/el-gato-con-sombrero"
+        },
+        {
+          "cine": "cinemark-mallplaza-oeste",
+          "dia": "2026-12-20",
+          "sala": "Sala 2",
+          "formato": "2D",
+          "idioma": "S/I",
+          "inicio": "2026-12-20T18:50:00-03:00",
+          "url": "https://www.cinemark.cl/pelicula/el-gato-con-sombrero/compra-entradas/entradas"
+        },
+        {
+          "cine": "cinepolis-cinepolis-la-reina",
+          "dia": "2026-12-21",
+          "sala": null,
+          "formato": "2D",
+          "idioma": "DOB",
+          "inicio": "2026-12-21T11:45:00-03:00",
+          "url": "https://cinepolis.com/cl?cinema=cinepolis-la-reina-santiago-oriente"
+        },
+        {
+          "cine": "cinemark-mallplaza-oeste",
+          "dia": "2026-12-21",
+          "sala": "Sala 2",
+          "formato": "2D",
+          "idioma": "S/I",
+          "inicio": "2026-12-21T13:10:00-03:00",
+          "url": "https://www.cinemark.cl/pelicula/el-gato-con-sombrero/compra-entradas/entradas"
+        },
+        {
+          "cine": "cineplanet-cp-florida",
+          "dia": "2026-12-21",
+          "sala": null,
+          "formato": "2D",
+          "idioma": "DOB",
+          "inicio": "2026-12-21T13:10:00-03:00",
+          "url": "https://www.cineplanet.cl/pelicula/el-gato-con-sombrero"
+        },
+        {
+          "cine": "cinemark-mallplaza-norte",
+          "dia": "2026-12-21",
+          "sala": "Sala 1",
+          "formato": "2D",
+          "idioma": "S/I",
+          "inicio": "2026-12-21T14:00:00-03:00",
+          "url": "https://www.cinemark.cl/pelicula/el-gato-con-sombrero/compra-entradas/entradas"
+        },
+        {
+          "cine": "cineplanet-cp-florida",
+          "dia": "2026-12-21",
+          "sala": null,
+          "formato": "2D",
+          "idioma": "DOB",
+          "inicio": "2026-12-21T15:45:00-03:00",
+          "url": "https://www.cineplanet.cl/pelicula/el-gato-con-sombrero"
+        },
+        {
+          "cine": "cinemark-mallplaza-oeste",
+          "dia": "2026-12-21",
+          "sala": "Sala 2",
+          "formato": "2D",
+          "idioma": "S/I",
+          "inicio": "2026-12-21T18:50:00-03:00",
+          "url": "https://www.cinemark.cl/pelicula/el-gato-con-sombrero/compra-entradas/entradas"
+        },
+        {
+          "cine": "cinepolis-cinepolis-la-reina",
+          "dia": "2026-12-22",
+          "sala": null,
+          "formato": "2D",
+          "idioma": "DOB",
+          "inicio": "2026-12-22T11:45:00-03:00",
+          "url": "https://cinepolis.com/cl?cinema=cinepolis-la-reina-santiago-oriente"
+        },
+        {
+          "cine": "cinemark-mallplaza-oeste",
+          "dia": "2026-12-22",
+          "sala": "Sala 2",
+          "formato": "2D",
+          "idioma": "S/I",
+          "inicio": "2026-12-22T13:10:00-03:00",
+          "url": "https://www.cinemark.cl/pelicula/el-gato-con-sombrero/compra-entradas/entradas"
+        },
+        {
+          "cine": "cineplanet-cp-florida",
+          "dia": "2026-12-22",
+          "sala": null,
+          "formato": "2D",
+          "idioma": "DOB",
+          "inicio": "2026-12-22T13:10:00-03:00",
+          "url": "https://www.cineplanet.cl/pelicula/el-gato-con-sombrero"
+        },
+        {
+          "cine": "cinemark-mallplaza-norte",
+          "dia": "2026-12-22",
+          "sala": "Sala 1",
+          "formato": "2D",
+          "idioma": "S/I",
+          "inicio": "2026-12-22T14:00:00-03:00",
+          "url": "https://www.cinemark.cl/pelicula/el-gato-con-sombrero/compra-entradas/entradas"
+        },
+        {
+          "cine": "cineplanet-cp-florida",
+          "dia": "2026-12-22",
+          "sala": null,
+          "formato": "2D",
+          "idioma": "DOB",
+          "inicio": "2026-12-22T15:45:00-03:00",
+          "url": "https://www.cineplanet.cl/pelicula/el-gato-con-sombrero"
+        },
+        {
+          "cine": "cinemark-mallplaza-oeste",
+          "dia": "2026-12-22",
+          "sala": "Sala 2",
+          "formato": "2D",
+          "idioma": "S/I",
+          "inicio": "2026-12-22T18:50:00-03:00",
+          "url": "https://www.cinemark.cl/pelicula/el-gato-con-sombrero/compra-entradas/entradas"
+        }
+      ]
+    },
+    {
       "id": "la-nueva-focker",
       "titulo": "La Nueva Focker",
       "duracion": 105,
@@ -22531,15 +21327,6 @@
           "url": "https://cinepolis.com/cl?cinema=cinepolis-parque-arauco-santiago-oriente"
         },
         {
-          "cine": "cineplanet-cp-costanera",
-          "dia": "2026-12-19",
-          "sala": null,
-          "formato": "2D",
-          "idioma": "SUB",
-          "inicio": "2026-12-19T13:15:00-03:00",
-          "url": "https://www.cineplanet.cl/pelicula/behemoth-una-vida-en-piezas"
-        },
-        {
           "cine": "el-biografo",
           "dia": "2026-12-19",
           "sala": null,
@@ -22592,6 +21379,15 @@
           "idioma": "SUB",
           "inicio": "2026-12-21T19:50:00-03:00",
           "url": "https://cinepolis.com/cl?cinema=cinepolis-la-reina-santiago-oriente"
+        },
+        {
+          "cine": "cineplanet-cp-costanera",
+          "dia": "2026-12-22",
+          "sala": null,
+          "formato": "2D",
+          "idioma": "SUB",
+          "inicio": "2026-12-22T13:30:00-03:00",
+          "url": "https://www.cineplanet.cl/pelicula/behemoth-una-vida-en-piezas"
         },
         {
           "cine": "normandie",
@@ -22670,53 +21466,6 @@
       ]
     },
     {
-      "id": "spider-man-un-nuevo-nuevo-dia",
-      "titulo": "Spider-man: Un [nuevo] Nuevo Día",
-      "duracion": 152,
-      "clasificacion": "S/I",
-      "genero": null,
-      "poster": "https://cdn.cinemark.cl/content/posters/HO00015962.jpg",
-      "sinopsis": null,
-      "funciones": [
-        {
-          "cine": "cinemark-mallplaza-oeste",
-          "dia": "2026-12-19",
-          "sala": "Sala 3",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-19T12:50:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/spider-man-un-nuevo-nuevo-dia/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-oeste",
-          "dia": "2026-12-20",
-          "sala": "Sala 3",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-20T12:50:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/spider-man-un-nuevo-nuevo-dia/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-oeste",
-          "dia": "2026-12-21",
-          "sala": "Sala 3",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-21T12:50:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/spider-man-un-nuevo-nuevo-dia/compra-entradas/entradas"
-        },
-        {
-          "cine": "cinemark-mallplaza-oeste",
-          "dia": "2026-12-22",
-          "sala": "Sala 3",
-          "formato": "2D",
-          "idioma": "S/I",
-          "inicio": "2026-12-22T12:50:00-03:00",
-          "url": "https://www.cinemark.cl/pelicula/spider-man-un-nuevo-nuevo-dia/compra-entradas/entradas"
-        }
-      ]
-    },
-    {
       "id": "wildwood-el-bosque-salvaje",
       "titulo": "Wildwood el Bosque Salvaje",
       "duracion": 139,
@@ -22760,6 +21509,44 @@
           "idioma": "SUB",
           "inicio": "2026-12-21T17:00:00-03:00",
           "url": "https://www.flow.cl/btn.php?token=tmi1ccq"
+        }
+      ]
+    },
+    {
+      "id": "spider-man-un-nuevo-nuevo-dia",
+      "titulo": "Spider-man: Un [nuevo] Nuevo Día",
+      "duracion": 152,
+      "clasificacion": "S/I",
+      "genero": null,
+      "poster": "https://cdn.cinemark.cl/content/posters/HO00015962.jpg",
+      "sinopsis": null,
+      "funciones": [
+        {
+          "cine": "cinemark-mallplaza-oeste",
+          "dia": "2026-12-20",
+          "sala": "Sala 3",
+          "formato": "2D",
+          "idioma": "S/I",
+          "inicio": "2026-12-20T12:50:00-03:00",
+          "url": "https://www.cinemark.cl/pelicula/spider-man-un-nuevo-nuevo-dia/compra-entradas/entradas"
+        },
+        {
+          "cine": "cinemark-mallplaza-oeste",
+          "dia": "2026-12-21",
+          "sala": "Sala 3",
+          "formato": "2D",
+          "idioma": "S/I",
+          "inicio": "2026-12-21T12:50:00-03:00",
+          "url": "https://www.cinemark.cl/pelicula/spider-man-un-nuevo-nuevo-dia/compra-entradas/entradas"
+        },
+        {
+          "cine": "cinemark-mallplaza-oeste",
+          "dia": "2026-12-22",
+          "sala": "Sala 3",
+          "formato": "2D",
+          "idioma": "S/I",
+          "inicio": "2026-12-22T12:50:00-03:00",
+          "url": "https://www.cinemark.cl/pelicula/spider-man-un-nuevo-nuevo-dia/compra-entradas/entradas"
         }
       ]
     },
